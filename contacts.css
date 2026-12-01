@@ -1,0 +1,19 @@
+h1{
+  text-align: center;
+}
+.navbar ul{
+  background-color: green;
+}
+.navbar a{
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+.photo{
+  text-align: center;
+  border: green;
+  width: 300px;
+  length: 300px;
+}
